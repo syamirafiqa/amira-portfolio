@@ -169,3 +169,20 @@ fieldset label{display:block}
 
 /* arrow buttons */
 .arrows .btn { background: #ffd9e1; }
+/* photo beside About me */
+.about > div { display: flow-root; }
+
+.me {
+  float: right;
+  width: clamp(120px, 28vw, 280px);
+  height: auto;
+  margin: 0 0 1rem 1.5rem;
+  border: var(--line);
+  border-radius: 20px;
+  background: var(--coral);
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+@media (max-width: 480px) {
+  .me { width: 110px; margin-left: 1rem; }
+}

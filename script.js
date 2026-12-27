@@ -3,7 +3,7 @@ const contacts = [
   { label: 'Email', value: 'syafiqahbasharuddin@gmail.com' },
   { label: 'Phone', value: '018-3249010' },
   { label: 'LinkedIn', value: 'www.linkedin.com/in/amirah-syafiqah-a80673405' },
-  { label: 'GitHub', value: 'github.com/amirah-syafiqah' }
+  { label: 'GitHub', value: 'https://github.com/syamirafiqa/amira-portfolio.git' }
 ];
 
 const box = document.querySelector('dialog');
